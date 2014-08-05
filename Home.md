@@ -1,0 +1,3 @@
+Welcome to the pghero wiki!
+
+* [[ERROR: pg_stat_statements must be loaded via shared_preload_libraries]]
