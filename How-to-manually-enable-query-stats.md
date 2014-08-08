@@ -1,8 +1,9 @@
-You may faced with the problem like "The database user does not have permission to enable query stats", because your app user don't has enough privileges.
+When you try to enable the query stats via PG Hero, you may be faced with an error message like "The database user does not have permission to enable query stats", because your app user doesn't has enough privileges.
 
-Quick solving is to enable it manually under another user with privileges:
-```
+You can solve this by enabling it manually with another user that has these privileges:
+
+```sql
 CREATE extension pg_stat_statements;
 ```
 
-For example, it will be works under "postgres" user.
+For example it will work with the "postgres" user.
