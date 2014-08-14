@@ -7,3 +7,10 @@ CREATE extension pg_stat_statements;
 ```
 
 For example it will work with the "postgres" user.
+
+Q:
+```sql
+CREATE extension pg_stat_statements;
+ERROR:  function "pg_stat_statements_reset" already exists with same argument types
+```
+Still see "Query stats are available but not enabled" in pghero.
