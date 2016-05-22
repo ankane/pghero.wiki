@@ -8,11 +8,16 @@ CREATE extension pg_stat_statements;
 
 For example it will work with the "postgres" user.
 
+### Local
 You will need also to update your `postgresql.conf` file as follows:
 
 ```
 shared_preload_libraries = 'pg_stat_statements'
 pg_stat_statements.track = all
 ```
+
+### Amazon RDS
+You will need to change the Parameters of your instance.
+reference: [https://pganalyze.com/docs/install/amazon_rds/01_configure_rds_instance](https://pganalyze.com/docs/install/amazon_rds/01_configure_rds_instance)
 
 **NB** These changes require database restart.
